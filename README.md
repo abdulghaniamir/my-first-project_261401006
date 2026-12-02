@@ -1,2 +1,7 @@
-# my-first-project_261401006
-My first Github repository
+# My First Project
+## About
+This is my first GitHub repository created in ICT Lab.
+## Student Info
+- Name: Abdul Ghani Amir
+- Program: BSCE
+- Date: December, 2026
